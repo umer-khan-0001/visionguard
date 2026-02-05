@@ -1,0 +1,133 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Models & Weights
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.engine
+models/*.tflite
+!models/.gitkeep
+
+# Data
+data/raw/
+data/processed/
+data/training/
+data/validation/
+data/test/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.mov
+!data/samples/
+!docs/images/
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Training Outputs
+runs/
+experiments/
+checkpoints/
+tensorboard/
+wandb/
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Documentation
+site/
+docs/_build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Cloud credentials
+credentials.json
+service-account.json
+*.pem
+*.key
+
+# Compiled
+*.o
+*.a
+*.lib
+*.dll
+*.dylib
+*.exe
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
